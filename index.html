@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Food Delivery App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🍴 FoodExpress</h1>
+  </header>
+
+  <main id="main">
+    <!-- User Login/Register -->
+    <section id="auth-section" class="center">
+      <div class="auth-box glass">
+        <h2>Login / Register</h2>
+        <input id="username" type="text" placeholder="Enter your name" />
+        <button onclick="registerUser()">Start Ordering</button>
+      </div>
+    </section>
+
+    <!-- Restaurant List -->
+    <section id="restaurant-section" class="hidden">
+      <h2>Choose a Restaurant</h2>
+      <div id="restaurant-list" class="card-container"></div>
+    </section>
+
+    <!-- Menu -->
+    <section id="menu-section" class="hidden">
+      <h2 id="menu-title"></h2>
+      <div id="menu-list" class="card-container"></div>
+      <div class="discount-box glass">
+        <input id="discount" placeholder="Discount Code (e.g., SAVE10)" />
+        <button onclick="applyDiscount()">Apply</button>
+        <p id="discount-msg"></p>
+      </div>
+      <button class="big-btn" onclick="placeOrder()">Place Order</button>
+    </section>
+
+    <!-- Payment -->
+    <section id="payment-section" class="hidden">
+      <h2>Payment</h2>
+      <div class="payment glass">
+        <p id="payment-amount"></p>
+        <button class="big-btn" onclick="makePayment()">Make Payment</button>
+      </div>
+    </section>
+
+    <!-- Tracking -->
+    <section id="tracking-section" class="hidden">
+      <h2>Delivery Tracking</h2>
+      <div id="progress-container" class="glass">
+        <div id="progress-bar"></div>
+      </div>
+      <ul id="tracking-updates"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 FoodExpress | Made with ❤️</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
